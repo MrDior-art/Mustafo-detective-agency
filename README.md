@@ -1,2 +1,2 @@
-# Mustafo-detective-agency
+# Mustafo-detective
 Official website for MUSTAFO DETECTIVE AGENCY — business intelligence, information analysis, VIP and event services.
